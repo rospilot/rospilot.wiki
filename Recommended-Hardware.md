@@ -1,0 +1,9 @@
+## Wifi Cards ##
+* [Dlink DWA-160A2](http://www.dlink.com/us/en/home-solutions/connect/adapters/dwa-160-xtreme-n-dual-band-usb-adapter)
+* [Alfa AWUS051NH](http://www.alfa.com.tw/products_show.php?pc=67&ps=23)
+
+## On-board Computers ##
+* [Odroid U3](http://www.hardkernel.com/main/products/prdt_info.php?g_code=g138745696275)
+
+## Cameras ##
+* [Mobius ActionCam](https://www.mobius-actioncam.com/)
