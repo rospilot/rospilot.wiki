@@ -9,4 +9,4 @@
 * [Mobius ActionCam](https://www.mobius-actioncam.com/)
 
 ## Flight Controllers ##
-* APM2 with Ardupilot
+* [APM2 with Ardupilot](https://store.3drobotics.com/products/apm-2-dot-6-plus-assembled-set-side-entry)
