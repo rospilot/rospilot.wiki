@@ -4,6 +4,7 @@
 
 ## On-board Computers ##
 * [Odroid U3](http://www.hardkernel.com/main/products/prdt_info.php?g_code=g138745696275)
+* [Odroid XU4](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G143452239825)
 
 ## Cameras ##
 * [Mobius ActionCam](https://www.mobius-actioncam.com/)
