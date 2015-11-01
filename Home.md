@@ -1,1 +1,1 @@
-Welcome to the rospilot wiki!
+Welcome to the Rospilot wiki! See [Supported Hardware](https://github.com/rospilot/rospilot/wiki/Supported-Hardware) to get started.
